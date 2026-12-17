@@ -65,6 +65,15 @@
 
 ---
 
+### GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=23f3000375&show_icons=true&theme=transparent&title_color=EA580C&icon_color=EA580C&text_color=94A3B8&border_color=27272A" height="165" alt="Veer Vikram Singh GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=23f3000375&layout=compact&theme=transparent&title_color=EA580C&text_color=94A3B8&border_color=27272A" height="165" alt="Top Languages" />
+</div>
+
+---
+
 <div align="center">
 
 **[veervikram.in](https://veervikram.in)** · **[LinkedIn](https://www.linkedin.com/in/veervikramsingh1/)** · **[Kaggle](https://www.kaggle.com/therealveer1)** · **Chennai, India**
